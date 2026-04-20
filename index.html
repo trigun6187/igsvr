@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InstaSaver PWA</title>
+    <link rel="manifest" href="/manifest.json">
+    <link rel="stylesheet" href="style.css">
+    <!-- Define scope for PWA look/feel -->
+    <meta name="theme-color" content="#333333">
+</head>
+<body>
+    <header>
+        <h1>Insta Media Saver</h1>
+    </header>
+    <main>
+        <div id="input-area">
+            <input type="text" id="instagram-url" placeholder="Paste Instagram Post/Profile Link Here" aria-label="Instagram URL Input">
+            <button id="download-btn">Get Media Links</button>
+        </div>
+        <div id="results-area">
+            <!-- Download links will be inserted here by script.js -->
+            <p id="status-message">Enter a link above to begin.</p>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
