@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const statusMessage = document.getElementById('status-message');
 
     // *** IMPORTANT: REPLACE THIS WITH YOUR ACTUAL BACKEND URL ***
-    const BACKEND_RESOLVER_URL = 'https://your-backend-url.com/resolve'; 
+    const BACKEND_RESOLVER_URL = 'http://localhost:3000/resolve'; 
 
     // 1. PWA Service Worker Registration
     if ('serviceWorker' in navigator) {
